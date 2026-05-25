@@ -1,10 +1,10 @@
-# Production-Ready: Autonomous Code Explainer Agent
+# Autonomous Code Explainer Agent
 
 An autonomous, low-latency AI agent engineered to ingest raw source code, perform architectural logic extraction, and transform highly technical codebases into clean, jargon-free documentation. Designed for seamless execution within standalone automation workflows or enterprise onboarding pipelines.
 
 ---
 
-## 🏗️ System Architecture & Workflow Pipeline
+## System Architecture & Workflow Pipeline
 
 This agent functions as a high-reasoning, standalone execution pipeline that decouples technical complexity from user-facing documentation.
 
@@ -38,7 +38,7 @@ This agent functions as a high-reasoning, standalone execution pipeline that dec
 
 ---
 
-## 🛠️ Deep-Dive Technical Implementation
+## Deep-Dive Technical Implementation
 
 ### Core Mechanics
 
@@ -53,7 +53,7 @@ This agent functions as a high-reasoning, standalone execution pipeline that dec
 
 ---
 
-## 🎛️ Architecture Objects & Topology
+## Architecture Objects & Topology
 
 | Object Reference | Instance Identity | Operational Scope / Stack |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ This agent functions as a high-reasoning, standalone execution pipeline that dec
 
 ---
 
-## 🚀 Quickstart & Zero-Friction Setup
+## Quickstart & Zero-Friction Setup
 
 ### 1. Environment Isolation
 
@@ -107,26 +107,26 @@ python main.py
 
 ---
 
-## 📋 Operational Contract & Definition of Done
+## Operational Contract & Definition of Done
 
 The agent strictly adheres to the following deterministic output schema. Any variation in formatting violates the system's runtime contract:
 
 ```markdown
-## 📝 WHAT IT DOES
+## WHAT IT DOES
 [1-2 sentence plain-English summary of what the code achieves]
 
-## ⚙️ HOW IT WORKS (Step-by-Step)
+## HOW IT WORKS (Step-by-Step)
 - [Step 1 explained simply without technical jargon]
 - [Step 2 explained simply without technical jargon]
 
-## 📥 EXPECTED OUTPUT
+## EXPECTED OUTPUT
 [Clear, highly detailed description of the final result when executed]
 
 ```
 
 ---
 
-## 🔐 Engineering Maintainability Guidelines
+## Engineering Maintainability Guidelines
 
 * **Modifying Capabilities:** To adjust persona bounds or upgrade models, edit configurations exclusively inside `agent.py`.
 * **Altering Output Contracts:** Operational instructions and strict formatting constraints are isolated in `task.py`.
